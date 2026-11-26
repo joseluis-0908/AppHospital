@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "724890271629",
+    "project_id": "actividades-hospital",
+    "storage_bucket": "actividades-hospital.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:724890271629:android:a8fa72c4c4daf55e1987c4",
+        "android_client_info": {
+          "package_name": "com.example.actividadhsjdp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "724890271629-grvl5h28fm4oq0488o1oko08876cfa1j.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAkBdp5tuBF7IUE5dixDlfM7usDZmjjKlk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "724890271629-grvl5h28fm4oq0488o1oko08876cfa1j.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
